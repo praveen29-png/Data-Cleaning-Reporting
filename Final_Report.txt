@@ -1,0 +1,14 @@
+
+DATA CLEANING AND REPORTING AUTOMATION
+======================================
+
+Original Records: 21
+Cleaned Records: 19
+Missing Values: 0
+Duplicate Records: 0
+
+
+Total Sales: Rs. 419500.00
+Average Sales: Rs. 22078.95
+
+Data Cleaning and Reporting Completed Successfully!
